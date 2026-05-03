@@ -1,0 +1,57 @@
+---
+title: "Nome Projeto"
+author: "André Savassi"
+date: ""
+date-format: short # formatacao dd/mm/aaaa
+lang: pt-BR #linguagem
+toc: true # indice
+number-sections: true
+fig-cap-location: top #localizacao titulo figura 
+bibliography: referencias.bib
+csl: vancouver.csl
+nocite: '@*'
+geometry:
+      - top=3cm
+      - left=3cm
+      - right=2cm
+      - bottom=2cm
+tbl-cap-location: top
+df-print: kable ## saida dos data frames serem kable
+fig-width: 10
+fig-height: 4
+format: 
+  html:
+    self-contained: true # tornar o html compartilhavel
+    theme: flatly
+  pdf: 
+    documentclass: scrreprt
+  docx: default
+editor: source
+editor_options:
+  chunk_output_type: console
+output: 
+  pdf_document:
+    margin: 1in
+    df_print:
+      digits: 3
+  word_document:
+      fig_caption: true
+      df_print: kable
+prefer-html: true
+execute:
+  echo: false
+  warning: false
+---
+
+
+```{r bibliotecas}
+if(!require(pacman)) install.packages("pacman")
+pacman::p_load(tidyverse, janitor, summarytools, readxl)
+```
+
+
+```{r}
+source(paste0(getwd(), "projeto.R"))
+```
+
+
