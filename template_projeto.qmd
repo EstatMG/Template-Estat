@@ -1,6 +1,6 @@
 ---
 title: "Nome Projeto"
-author: "André Savassi"
+author: "Nome Membro"
 date: ""
 date-format: short # formatacao dd/mm/aaaa
 lang: pt-BR #linguagem
